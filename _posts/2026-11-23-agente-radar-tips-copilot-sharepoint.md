@@ -44,10 +44,10 @@ La solución tiene pocas piezas, y cada una con una responsabilidad clara:
 
 ```mermaid
 flowchart LR
-    A[Fuentes preferentes<br/>y búsqueda web] --> B[Agente de radar]
-    B --> C{¿Existe ya<br/>en la lista?}
+    A[Fuentes preferentes y búsqueda web] --> B[Agente de radar]
+    B --> C{¿Existe ya en la lista?}
     C -- Sí --> D[Descartar]
-    C -- No --> E[Lista Tips Copilot<br/>Estado: Nuevo]
+    C -- No --> E[Lista Tips Copilot · Estado Nuevo]
     E --> F[Agente revisor]
     F --> G[Revisado / Publicado]
     F --> H[Descartado]
