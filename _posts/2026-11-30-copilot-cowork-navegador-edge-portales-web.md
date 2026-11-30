@@ -4,6 +4,9 @@ date: 2026-11-30 10:00:00 +0100
 categories: [Copilot, Cowork]
 tags: [copilot, copilot-cowork, microsoft-edge, agentes, productividad, crm]
 description: Cómo delegar en Copilot Cowork tareas en portales web usando tu propia sesión de Edge; requisitos, activación y cinco casos probados en CRM, portales de soporte, aplicaciones a medida y Microsoft Learn.
+image:
+  path: 00-portada.png
+  alt: Copilot Cowork usa el navegador para completar cinco tareas en portales y aplicaciones web; caso en el CRM, ficha para validar, tiques exportados, informe en Word y resumen de Microsoft Learn
 media_subpath: /assets/img/posts/copilot-cowork-navegador-edge-portales-web/
 ---
 
