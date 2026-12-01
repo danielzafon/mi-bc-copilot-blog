@@ -72,7 +72,6 @@ Lo preocupante no es que fallara algo, sino que **el correo no lo reflejaba**. C
 
 Con lo visto, si lo convirtiera en una skill de Cowork, le pondría estas reglas:
 
-- **Empresa y entorno siempre explícitos.** Probar primero por API y usar el navegador solo como plan B.
 - **La disponibilidad se lee de la línea del pedido** (disponible y reservado) o de *Fechas de entrega comprometidas*, nunca del inventario total.
 - **Si hay saldo vencido o se supera el crédito, se para y se pregunta** antes de seguir.
 - **El correo de confirmación se crea como borrador**, salvo que se indique lo contrario.
