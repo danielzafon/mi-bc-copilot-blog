@@ -88,5 +88,3 @@ Cowork ya es útil como **comercial de back-office**: convierte una petición en
 Está claro que, para llevar esto a un entorno productivo, tenemos que depurar las instrucciones con una skill como la que he descrito. Pero el punto de partida es muy prometedor.
 
 La clave sigue siendo la misma que en los casos anteriores: reglas claras, revisión humana en los puntos de riesgo (crédito y comunicación con el cliente) y no fiarse de un dato que parece bueno, como el stock total. Mi recomendación, si quieres probarlo, es empezar en un sandbox y con el correo siempre como borrador hasta que tengas las reglas afinadas.
-
-El siguiente paso que quiero probar es hacer lo mismo vía MCP o API de Business Central, sin navegador, o que la skill se dispare directamente desde el correo entrante del cliente.
