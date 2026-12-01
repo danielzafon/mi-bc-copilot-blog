@@ -45,7 +45,6 @@ El entorno es un sandbox con la empresa de demostración CRONUS ES. Cowork traba
 ## Qué funcionó
 
 - **Entendió una petición de negocio**, sin que tuviera que explicarle páginas, tablas ni campos.
-- **Navegó usando URLs con `page=` y `filter=`** en lugar de ir haciendo clic por la interfaz. Es más rápido y bastante más fiable.
 - **Leyó el email de la ficha del cliente en Business Central**; no lo inventó ni lo dedujo.
 - **El resumen final separó lo hecho de lo pendiente**: el pedido sigue en estado **Abierto** (no lo lanzó), hay un aviso de saldo vencido y la comprobación de fechas quedó incompleta. Y terminó preguntando si quería que reintentara la comprobación y lanzara el pedido, en lugar de hacerlo por su cuenta.
 
